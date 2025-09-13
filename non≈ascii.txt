@@ -1,0 +1,3 @@
+The file name is: non≈ascii.txt
+
+Note the almost equal to glyph (U+2248).
